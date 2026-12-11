@@ -14,7 +14,7 @@
   "files": ["dist"],
   "dependencies": {
     "@vessel/shared": "^0.10.0",
-    "js-yaml": "^5.4.3"
+    "js-yaml": "^5.5.1"
   },
   "scripts": {
     "build": "tsc -b",
